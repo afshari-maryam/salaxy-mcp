@@ -1,0 +1,19 @@
+{
+  "name": "salaxy-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Finnish payroll (palkanlaskenta) API",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  }
+}
